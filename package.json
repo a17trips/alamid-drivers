@@ -1,0 +1,16 @@
+{
+  "name": "alamid-drivers",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ALAMID Drivers — trips for the ops team and one account per driver",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "pg": "^8.11.5",
+    "web-push": "^3.6.7"
+  }
+}
